@@ -1,0 +1,19 @@
+.tarea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    border: 1px solid black;
+    width: 400px;
+    height: 60px;
+    margin-left: 4rem;
+    position: relative;
+    margin-bottom: 10px;
+    top: 80px;
+}
+
+.eliminar {
+    width: 25px;
+    height: 18px;
+    border: 1px solid black;
+}

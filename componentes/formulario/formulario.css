@@ -1,0 +1,13 @@
+.form-tareas {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2rem;
+    position: absolute;
+    top: 0px;
+}
+
+.agregar {
+    height: 30px;
+    width: 100px;
+}
